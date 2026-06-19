@@ -1,0 +1,15 @@
+# Hugo output
+public/
+resources/
+node_modules/
+.hugo_build.lock
+
+# Systeembestanden
+.DS_Store
+Thumbs.db
+
+# VS Code instellingen
+.vscode/
+
+# Lokale configuratie
+.env
