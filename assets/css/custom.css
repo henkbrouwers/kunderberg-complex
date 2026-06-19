@@ -1,0 +1,41 @@
+:root {
+    --green-opacity: 0.2;
+}
+
+/* 1. Hero vullend maken */
+.hero {
+    height: 100vh !important;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    background: linear-gradient(rgba(34, 139, 34, var(--green-opacity)), rgba(34, 139, 34, var(--green-opacity))), url('/images/background.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; 
+    padding: 50px;
+}
+
+/* 2. Tekst wit en links */
+.hero .prose {
+    color: white !important;
+    max-width: 600px;
+    margin: 0;
+}
+
+/* 3. Recente publicaties rechtsonder */
+.home-grid {
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+    text-align: right;
+    color: white;
+}
+
+.recent a {
+    color: white;
+}

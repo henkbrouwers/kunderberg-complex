@@ -1,0 +1,16 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="prose">
+    {{ .Content }}
+  </div>
+
+  <div class="home-grid">
+    <div class="recent">
+      <h2>Recente Publicaties</h2>
+      {{ range first 3 .Site.RegularPages }}
+        <p><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

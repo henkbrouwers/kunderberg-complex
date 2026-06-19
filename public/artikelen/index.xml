@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Artikelen on Kunderberg-Complex</title>
+    <link>http://localhost:1313/artikelen/</link>
+    <description>Recent content in Artikelen on Kunderberg-Complex</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>nl</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Thu, 11 Jun 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/artikelen/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>De geschiedenis van het Kunderberg-Complex</title>
+      <link>http://localhost:1313/artikelen/geschiedenis/</link>
+      <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/artikelen/geschiedenis/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Boorvliegen (Tephritidae) op de Putberg</title>
+      <link>http://localhost:1313/artikelen/boorvliegen/</link>
+      <pubDate>Sat, 06 Dec 2025 17:53:18 +0100</pubDate>
+      
+      <guid>http://localhost:1313/artikelen/boorvliegen/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>
