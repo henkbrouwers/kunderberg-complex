@@ -1,41 +1,48 @@
-:root {
-    --green-opacity: 0.2;
+/* 1. Forceer de achtergrond */
+body {
+    background: linear-gradient(rgba(5, 25, 5, 0.70), rgba(5, 25, 5, 0.70)), url('/images/background.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-attachment: fixed !important;
 }
 
-/* 1. Hero vullend maken */
-.hero {
-    height: 100vh !important;
-    width: 100vw;
-    position: relative;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
-    background: linear-gradient(rgba(34, 139, 34, var(--green-opacity)), rgba(34, 139, 34, var(--green-opacity))), url('/images/background.jpg');
-    background-size: cover;
-    background-position: center;
+/* 2. Hef de smalle container van Blowfish op */
+.main, .container, .max-w-7xl {
+    max-width: 100vw !important;
+    width: 100vw !important;
+    padding: 0 !important;
+}
+
+/* 3. Jouw layout */
+.kunderberg-wrapper {
     display: flex;
     flex-direction: column;
-    justify-content: flex-end; 
-    padding: 50px;
+    min-height: 80vh;
+    padding: 5vh 8vw;
 }
 
-/* 2. Tekst wit en links */
-.hero .prose {
-    color: white !important;
-    max-width: 600px;
-    margin: 0;
-}
-
-/* 3. Recente publicaties rechtsonder */
-.home-grid {
-    position: absolute;
-    bottom: 2rem;
-    right: 2rem;
-    text-align: right;
+.kunderberg-title {
+    text-align: center;
     color: white;
+    font-size: 3rem;
+    margin-bottom: auto;
 }
 
-.recent a {
-    color: white;
+.kunderberg-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: auto;
 }
+
+.kunderberg-text { width: 45%; color: white; }
+.kunderberg-links { width: 45%; color: white; text-align: right; }
+
+.kunderberg-footer {
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+/* 4. Verberg thema-onderdelen */
+footer, .footer, .brand, .site-header { display: none !important; }

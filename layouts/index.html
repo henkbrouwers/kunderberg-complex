@@ -1,16 +1,22 @@
 {{ define "main" }}
-<section class="hero">
-  <div class="prose">
-    {{ .Content }}
-  </div>
-
-  <div class="home-grid">
-    <div class="recent">
-      <h2>Recente Publicaties</h2>
-      {{ range first 3 .Site.RegularPages }}
-        <p><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
-      {{ end }}
+<div class="kunderberg-wrapper">
+    <h1 class="kunderberg-title">Kunderberg-Complex</h1>
+    
+    <div class="kunderberg-content">
+        <div class="kunderberg-text">
+            {{ .Content }}
+        </div>
+        
+        <div class="kunderberg-links">
+            <h2 style="margin: 0 0 10px 0; font-size: 1.2rem;">Recente Publicaties</h2>
+            {{ range first 3 .Site.RegularPages }}
+                <p style="margin: 5px 0;"><a href="{{ .RelPermalink }}" style="color:white; text-decoration:underline;">{{ .Title }}</a></p>
+            {{ end }}
+        </div>
     </div>
-  </div>
-</section>
+
+    <div class="kunderberg-footer">
+        © 2026 | Kunderberg-Complex
+    </div>
+</div>
 {{ end }}

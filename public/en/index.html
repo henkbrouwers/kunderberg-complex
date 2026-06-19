@@ -117,8 +117,8 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="/css/main.bundle.min.370871647cb4079dbac533a5131c0a36282148f0010e07870a67597abe74e5107dc2eb67dd7240abcdecc8b0ea265d69ca58f4864b4e6925eb8a744c41ceaba0.css"
-    integrity="sha512-NwhxZHy0B526xTOlExwKNighSPABDgeHCmdZer505RB9wutn3XJAq83syLDqJl1pylj0hktOaSXrinRMQc6roA==">
+    href="/css/main.bundle.min.291c79cd7f1eabe67b4174eb7eb4c6c4f0bf74e8f9d219b6cbb1ba9bab4e4f4f5a2d09919426c35c6de958575c2a92d138987b6fc717a57bfbc96a96b4e3c6f1.css"
+    integrity="sha512-KRx5zX8eq&#43;Z7QXTrfrTGxPC/dOj50hm2y7G6m6tOT09aLQmRlCbDXG3pWFdcKpLROJh7b8cXpXv7yWqWtOPG8Q==">
 
   
   
@@ -687,50 +687,62 @@
     <div class="relative flex flex-col grow">
       <main id="main-content" class="grow">
         
-  
-  
+<style>
+     
+    body, main, .main, .container, .prose {
+        max-width: 100vw !important;
+        width: 100vw !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow-x: hidden;
+    }
+    .hero-bg {
+        position: fixed !important;
+        top: 0; left: 0;
+        width: 100vw !important;
+        height: 100vh !important;
+        z-index: -1 !important;
+        background: linear-gradient(rgba(34, 139, 34, 0.6), rgba(34, 139, 34, 0.6)), url('/images/background.jpg');
+        background-size: cover;
+    }
+    .header-wrapper, .site-title {
+        position: absolute !important;
+        top: 20px !important;
+        width: 100vw !important;
+        text-align: center !important;
+        font-size: 2.5rem !important;
+        color: white !important;
+        z-index: 20;
+    }
+    .content-wrapper {
+        position: absolute !important;
+        top: 15vh;
+        width: 100vw !important;
+        padding: 0 8vw !important;
+        display: flex !important;
+        justify-content: space-between !important;
+        z-index: 10;
+    }
+    .prose, .recent-posts {
+        width: 35% !important;
+        color: white !important;
+    }
+    .recent-posts { text-align: right; }
+    .footer, footer { display: none !important; }
+</style>
+
+<section class="hero-bg"></section>
+<header class="site-title">Kunderberg-Complex</header>
+
+<div class="content-wrapper">
+  <div class="prose">
     
-<article
-  class=" flex flex-col items-center justify-center text-center">
-  <header class="relative px-1 py-1 flex flex-col items-center mb-3">
+  </div>
+  <div class="recent-posts">
+    <h2>Recente Publicaties</h2>
     
-    <h1 class="text-4xl font-extrabold">
-      My New Hugo Project
-    </h1>
-    
-    <div class="mt-1 text-2xl">
-      
-
-    </div>
-  </header>
-  <section class="prose dark:prose-invert w-full"></section>
-</article>
-<section>
-  
-
-
-  
-    
-  
-  <h2 class="mt-8 text-2xl font-extrabold mb-10">Recent</h2>
-
-  
-    
-
-
-
-<section class="space-y-10 w-full">
-  
-</section>
-
-  
-
-  
-
-
-</section>
-
-  
+  </div>
+</div>
 
         
 
